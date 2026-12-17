@@ -38,7 +38,8 @@ class Dataset(ABC):
                 for f in files:
                     print("  ", f)
                 return
-            self.api.create_repo(self.repo_id, repo_type="dataset", exist_ok=True)
+            if not self.api.repo_exists(self.repo_id, repo_type="dataset"):
+                self.api.create_repo(self.repo_id, repo_type="dataset")
             self.api.upload_folder(repo_id=self.repo_id, repo_type="dataset", folder_path=out, commit_message="Update data")
 
 
