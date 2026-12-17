@@ -1,4 +1,4 @@
-﻿# ZaoSeq Hugging Face 資料集
+# ZaoSeq Hugging Face 資料集
 
 | 資料夾 | HF 資料集 | 來源 |
 | --- | --- | --- |
